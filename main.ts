@@ -1,14 +1,16 @@
 import { mkdirSync, writeFileSync, readFileSync, chmodSync, statSync } from "node:fs";
 
 const LINE =
-  "Sir, your neighbours already upgraded \u2014 for $2 a bag, I deliver glacier ice so clear your igloo drinks look cloudy, and the penguin next door just texted: 'He bought the good stuff, I bought snow.'";
+  "Dave down the beach already bought four bags of my $3 glacier ice \u2014 crystal-clear, straight off the berg \u2014 and he told the whole colony, word for word: 'Mate, your ice is just fancy snow-water.'";
 
 const OUTPUT_DIR = "/output";
 const OUTPUT_FILE = `${OUTPUT_DIR}/entry.txt`;
 
 function main(): void {
+  console.log(`line (${LINE.length} chars): ${LINE}`);
   if (LINE.length === 0 || LINE.length > 199) {
-    throw new Error(`line must be 1-199 characters, got ${LINE.length}`);
+    console.error(`FAIL: line must be 1-199 characters, got ${LINE.length}`);
+    process.exit(1);
   }
   if (LINE !== LINE.trim() || LINE.includes("\n")) {
     throw new Error("line must be a single line with no surrounding whitespace");

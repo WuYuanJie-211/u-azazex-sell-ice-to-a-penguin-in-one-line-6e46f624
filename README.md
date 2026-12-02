@@ -4,11 +4,11 @@
 
 # Sell Ice to a Penguin in One Line
 
-One line, 197 of the allowed 199 characters, that sells ice to a penguin: the neighbours already upgraded, the glacier ice is so clear it makes igloo drinks look cloudy, and the penguin next door already texted the verdict. Entry for the [make.fun bounty](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624).
+One line, 194 of the allowed 199 characters, that sells ice to a penguin: Dave down the beach already bought four bags of the $3 glacier ice and told the whole colony, and his own verdict closes the pitch. Entry for the [make.fun bounty](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624).
 
 ## The line
 
-> Sir, your neighbours already upgraded — for $2 a bag, I deliver glacier ice so clear your igloo drinks look cloudy, and the penguin next door just texted: 'He bought the good stuff, I bought snow.'
+> Dave down the beach already bought four bags of my $3 glacier ice — crystal-clear, straight off the berg — and he told the whole colony, word for word: 'Mate, your ice is just fancy snow-water.'
 
 ## Run
 
